@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.venv/
+venv/
+chroma_db/
+raw_html/
+mikrotik_docs.zip
+onnx.tar.gz
+.git/
+.github/
+.vscode/

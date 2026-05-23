@@ -1,0 +1,12 @@
+services:
+  mikrotik-docs-mcp-server:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    image: mikrotik-docs-mcp-server:latest
+    container_name: mikrotik-docs-mcp-server
+    environment:
+      - MIKROTIK_DOCS_DIR=/app/docs
+    stdin_open: true # Equivalent to -i
+    tty: true        # Equivalent to -t
+    restart: "no"

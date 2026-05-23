@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "mikrotik-docs": {
+      "command": "docker",
+      "args": [
+        "run",
+        "-i",
+        "--rm",
+        "mikrotik-docs-mcp-server"
+      ]
+    }
+  }
+}
